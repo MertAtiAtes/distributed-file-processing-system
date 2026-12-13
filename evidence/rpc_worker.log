@@ -1,0 +1,15 @@
+2026-12-04 13:02:56 | INFO | rpc_worker | event=WORKER_STARTED | msg=Listening on 127.0.0.1:5002 with DATA_DIR=/Users/mertates/Desktop/kodlar/project_3/data
+2026-12-04 13:19:36 | INFO | rpc_worker | event=RPC_REQUEST_RECEIVED | job_id=10d163f3a30c | msg=from=127.0.0.1:49844 operation=text_report input_file=jobs/10d163f3a30c/notes.txt
+2026-12-04 13:19:36 | INFO | rpc_worker | event=RPC_COMPLETED | job_id=10d163f3a30c | msg=operation=text_report report=text_report.json
+2026-12-04 13:32:49 | INFO | rpc_worker | event=RPC_REQUEST_RECEIVED | job_id=405614598044 | msg=from=127.0.0.1:49870 operation=text_report input_file=jobs/405614598044/notes.txt
+2026-12-04 13:32:49 | INFO | rpc_worker | event=RPC_COMPLETED | job_id=405614598044 | msg=operation=text_report report=text_report.json
+2026-12-04 13:34:35 | INFO | rpc_worker | event=RPC_REQUEST_RECEIVED | job_id=0a73e08bad26 | msg=from=127.0.0.1:49881 operation=csv_summary input_file=jobs/0a73e08bad26/grades.csv
+2026-12-04 13:34:35 | WARNING | rpc_worker | event=RPC_FAILED | job_id=0a73e08bad26 | msg=Processing error for request_id=067d3da41c6944dca245cce5278df975 | error=INVALID_CSV: CSV dosyası boş veya başlık satırı yok.
+2026-12-04 13:36:47 | INFO | rpc_worker | event=RPC_REQUEST_RECEIVED | job_id=2a81372edfa4 | msg=from=127.0.0.1:49890 operation=csv_summary input_file=jobs/2a81372edfa4/grades.csv
+2026-12-04 13:36:47 | INFO | rpc_worker | event=RPC_COMPLETED | job_id=2a81372edfa4 | msg=operation=csv_summary report=csv_summary.json
+2026-12-04 13:47:05 | INFO | rpc_worker | event=RPC_REQUEST_RECEIVED | job_id=4e994ac445c0 | msg=from=127.0.0.1:49935 operation=text_report input_file=jobs/4e994ac445c0/notes.txt
+2026-12-04 13:47:05 | INFO | rpc_worker | event=RPC_REQUEST_RECEIVED | job_id=4130bc38d9ef | msg=from=127.0.0.1:49936 operation=csv_summary input_file=jobs/4130bc38d9ef/grades.csv
+2026-12-04 13:47:05 | INFO | rpc_worker | event=RPC_COMPLETED | job_id=4e994ac445c0 | msg=operation=text_report report=text_report.json
+2026-12-04 13:47:05 | INFO | rpc_worker | event=RPC_COMPLETED | job_id=4130bc38d9ef | msg=operation=csv_summary report=csv_summary.json
+2026-12-04 13:53:11 | INFO | rpc_worker | event=RPC_REQUEST_RECEIVED | job_id=f86f0dd9f59f | msg=from=127.0.0.1:49974 operation=csv_summary input_file=jobs/f86f0dd9f59f/broken.csv
+2026-12-04 13:53:11 | WARNING | rpc_worker | event=RPC_FAILED | job_id=f86f0dd9f59f | msg=Processing error for request_id=4e5880459e7f482c97fe02d42aeabbfd | error=INVALID_CSV: Veri satırı 1 içinde 3 alan var; beklenen 2.

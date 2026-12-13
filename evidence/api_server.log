@@ -1,0 +1,134 @@
+2026-12-04 13:03:19 | INFO | api_server | event=WS_STARTED | msg=WebSocket monitor listening on 127.0.0.1:5003
+2026-12-04 13:03:19 | INFO | api_server | event=TRANSFER_STARTED | msg=TCP file transfer listening on 127.0.0.1:5001
+2026-12-04 13:03:19 | INFO | api_server | event=REST_STARTED | msg=REST API listening on 127.0.0.1:5000 (RPC -> 127.0.0.1:5002)
+2026-12-04 13:05:01 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49734)
+2026-12-04 13:05:03 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49735)
+2026-12-04 13:05:05 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49736)
+2026-12-04 13:05:07 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49737)
+2026-12-04 13:05:10 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49738)
+2026-12-04 13:05:13 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49739)
+2026-12-04 13:05:16 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49740)
+2026-12-04 13:05:18 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49741)
+2026-12-04 13:05:21 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49742)
+2026-12-04 13:05:23 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49743)
+2026-12-04 13:05:26 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49744)
+2026-12-04 13:05:28 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49745)
+2026-12-04 13:05:31 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49746)
+2026-12-04 13:05:35 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49747)
+2026-12-04 13:05:39 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49748)
+2026-12-04 13:05:46 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49749)
+2026-12-04 13:05:52 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49750)
+2026-12-04 13:05:57 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49751)
+2026-12-04 13:06:03 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49752)
+2026-12-04 13:06:07 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49753)
+2026-12-04 13:06:13 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49754)
+2026-12-04 13:06:18 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49755)
+2026-12-04 13:06:22 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49756)
+2026-12-04 13:06:30 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49757)
+2026-12-04 13:06:35 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49758)
+2026-12-04 13:06:43 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49759)
+2026-12-04 13:06:48 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49760)
+2026-12-04 13:06:54 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49761)
+2026-12-04 13:07:01 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49762)
+2026-12-04 13:07:05 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49763)
+2026-12-04 13:07:08 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49764)
+2026-12-04 13:07:13 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49765)
+2026-12-04 13:07:18 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49766)
+2026-12-04 13:07:23 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49767)
+2026-12-04 13:07:29 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49768)
+2026-12-04 13:07:36 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49769)
+2026-12-04 13:07:42 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49770)
+2026-12-04 13:07:49 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49771)
+2026-12-04 13:07:53 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49772)
+2026-12-04 13:08:00 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49773)
+2026-12-04 13:08:05 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49775)
+2026-12-04 13:08:11 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49776)
+2026-12-04 13:08:18 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49777)
+2026-12-04 13:08:25 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49778)
+2026-12-04 13:08:29 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49779)
+2026-12-04 13:08:34 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49780)
+2026-12-04 13:08:40 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49781)
+2026-12-04 13:08:45 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49782)
+2026-12-04 13:08:51 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49783)
+2026-12-04 13:08:58 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49784)
+2026-12-04 13:09:01 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49785)
+2026-12-04 13:09:04 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49786)
+2026-12-04 13:09:07 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49788)
+2026-12-04 13:09:09 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49789)
+2026-12-04 13:09:12 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49790)
+2026-12-04 13:09:15 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49791)
+2026-12-04 13:09:18 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49792)
+2026-12-04 13:09:21 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49793)
+2026-12-04 13:09:24 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49794)
+2026-12-04 13:09:27 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49795)
+2026-12-04 13:09:30 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49796)
+2026-12-04 13:09:33 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49797)
+2026-12-04 13:09:36 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49798)
+2026-12-04 13:09:40 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49799)
+2026-12-04 13:09:43 | INFO | api_server | event=WS_STARTED | msg=WebSocket monitor listening on 127.0.0.1:5003
+2026-12-04 13:09:43 | INFO | api_server | event=TRANSFER_STARTED | msg=TCP file transfer listening on 127.0.0.1:5001
+2026-12-04 13:09:43 | INFO | api_server | event=REST_STARTED | msg=REST API listening on 127.0.0.1:5000 (RPC -> 127.0.0.1:5002)
+2026-12-04 13:09:43 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49801)
+2026-12-04 13:09:50 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49802)
+2026-12-04 13:09:58 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49805)
+2026-12-04 13:10:05 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49806)
+2026-12-04 13:10:10 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49807)
+2026-12-04 13:10:16 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49808)
+2026-12-04 13:10:22 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49809)
+2026-12-04 13:10:34 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49813)
+2026-12-04 13:10:39 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49814)
+2026-12-04 13:10:42 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49815)
+2026-12-04 13:10:46 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49816)
+2026-12-04 13:10:54 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49817)
+2026-12-04 13:11:01 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49818)
+2026-12-04 13:11:03 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49819)
+2026-12-04 13:11:06 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49820)
+2026-12-04 13:11:09 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49821)
+2026-12-04 13:11:12 | INFO | api_server | event=WS_CLIENT_DISCONNECTED | msg=Monitor client closed: ('127.0.0.1', 49822)
+2026-12-04 13:12:24 | INFO | api_server | event=WS_STARTED | msg=WebSocket monitor listening on 127.0.0.1:5003
+2026-12-04 13:12:24 | INFO | api_server | event=TRANSFER_STARTED | msg=TCP file transfer listening on 127.0.0.1:5001
+2026-12-04 13:12:24 | INFO | api_server | event=REST_STARTED | msg=REST API listening on 127.0.0.1:5000 (RPC -> 127.0.0.1:5002)
+2026-12-04 13:18:50 | INFO | api_server | event=WS_STARTED | msg=WebSocket monitor listening on 127.0.0.1:5003
+2026-12-04 13:18:50 | INFO | api_server | event=TRANSFER_STARTED | msg=TCP file transfer listening on 127.0.0.1:5001
+2026-12-04 13:18:50 | INFO | api_server | event=REST_STARTED | msg=REST API listening on 127.0.0.1:5000 (RPC -> 127.0.0.1:5002)
+2026-12-04 13:19:36 | INFO | api_server | event=JOB_CREATED | job_id=10d163f3a30c | msg=operation=text_report filename=notes.txt
+2026-12-04 13:19:36 | INFO | api_server | event=UPLOAD_ACCEPTED | job_id=10d163f3a30c | msg=Dosya boyutu ve SHA-256 doğrulandı.
+2026-12-04 13:19:36 | INFO | api_server | event=PROCESSING_STARTED | job_id=10d163f3a30c | msg=operation=text_report
+2026-12-04 13:19:36 | INFO | api_server | event=PROCESSING_COMPLETED | job_id=10d163f3a30c | msg=report=text_report.json
+2026-12-04 13:19:36 | INFO | api_server | event=REPORT_DOWNLOADED | job_id=10d163f3a30c | msg=to=127.0.0.1:49846 filename=text_report.json size=64
+2026-12-04 13:27:11 | WARNING | api_server | event=UPLOAD_REJECTED | job_id=10d163f3a30c | msg=from=127.0.0.1:49855 | error=INVALID_JOB_STATE: Dosya yalnızca WAITING_FOR_UPLOAD durumunda yüklenebilir (mevcut: COMPLETED).
+2026-12-04 13:30:34 | INFO | api_server | event=JOB_CREATED | job_id=405614598044 | msg=operation=text_report filename=notes.txt
+2026-12-04 13:31:25 | INFO | api_server | event=UPLOAD_ACCEPTED | job_id=405614598044 | msg=Dosya boyutu ve SHA-256 doğrulandı.
+2026-12-04 13:32:49 | INFO | api_server | event=PROCESSING_STARTED | job_id=405614598044 | msg=operation=text_report
+2026-12-04 13:32:49 | INFO | api_server | event=PROCESSING_COMPLETED | job_id=405614598044 | msg=report=text_report.json
+2026-12-04 13:33:59 | INFO | api_server | event=REPORT_DOWNLOADED | job_id=405614598044 | msg=to=127.0.0.1:49875 filename=text_report.json size=65
+2026-12-04 13:34:35 | INFO | api_server | event=JOB_CREATED | job_id=0a73e08bad26 | msg=operation=csv_summary filename=grades.csv
+2026-12-04 13:34:35 | INFO | api_server | event=UPLOAD_ACCEPTED | job_id=0a73e08bad26 | msg=Dosya boyutu ve SHA-256 doğrulandı.
+2026-12-04 13:34:35 | INFO | api_server | event=PROCESSING_STARTED | job_id=0a73e08bad26 | msg=operation=csv_summary
+2026-12-04 13:34:35 | ERROR | api_server | event=PROCESSING_FAILED | job_id=0a73e08bad26 | msg=RPC işlemi başarısız. | error=INVALID_CSV: CSV dosyası boş veya başlık satırı yok.
+2026-12-04 13:36:47 | INFO | api_server | event=JOB_CREATED | job_id=2a81372edfa4 | msg=operation=csv_summary filename=grades.csv
+2026-12-04 13:36:47 | INFO | api_server | event=UPLOAD_ACCEPTED | job_id=2a81372edfa4 | msg=Dosya boyutu ve SHA-256 doğrulandı.
+2026-12-04 13:36:47 | INFO | api_server | event=PROCESSING_STARTED | job_id=2a81372edfa4 | msg=operation=csv_summary
+2026-12-04 13:36:47 | INFO | api_server | event=PROCESSING_COMPLETED | job_id=2a81372edfa4 | msg=report=csv_summary.json
+2026-12-04 13:36:47 | INFO | api_server | event=REPORT_DOWNLOADED | job_id=2a81372edfa4 | msg=to=127.0.0.1:49893 filename=csv_summary.json size=340
+2026-12-04 13:40:27 | INFO | api_server | event=JOB_CREATED | job_id=b56900cbc524 | msg=operation=text_report filename=notes.txt
+2026-12-04 13:41:40 | WARNING | api_server | event=UPLOAD_REJECTED | job_id=b56900cbc524 | msg=from=127.0.0.1:49912 size=10485761 | error=File exceeds 10 MiB limit
+2026-12-04 13:42:15 | WARNING | api_server | event=UPLOAD_REJECTED | job_id=b56900cbc524 | msg=Yükleme başarısız; kısmi dosya temizlendi. | error=SHA-256 uyuşmuyor (beklenen=0000000000000000000000000000000000000000000000000000000000000000, hesaplanan=e30950299210c33f0bf4348340758506db373e7ccb905d965ffcbfc8f65e700e).
+2026-12-04 13:43:10 | WARNING | api_server | event=TRANSFER_PROTOCOL_ERROR | msg=from=127.0.0.1:49916 | error=INVALID_JSON: Bozuk JSON kontrol mesajı: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+2026-12-04 13:47:05 | INFO | api_server | event=JOB_CREATED | job_id=4e994ac445c0 | msg=operation=text_report filename=notes.txt
+2026-12-04 13:47:05 | INFO | api_server | event=JOB_CREATED | job_id=4130bc38d9ef | msg=operation=csv_summary filename=grades.csv
+2026-12-04 13:47:05 | INFO | api_server | event=UPLOAD_ACCEPTED | job_id=4e994ac445c0 | msg=Dosya boyutu ve SHA-256 doğrulandı.
+2026-12-04 13:47:05 | INFO | api_server | event=UPLOAD_ACCEPTED | job_id=4130bc38d9ef | msg=Dosya boyutu ve SHA-256 doğrulandı.
+2026-12-04 13:47:05 | INFO | api_server | event=PROCESSING_STARTED | job_id=4e994ac445c0 | msg=operation=text_report
+2026-12-04 13:47:05 | INFO | api_server | event=PROCESSING_STARTED | job_id=4130bc38d9ef | msg=operation=csv_summary
+2026-12-04 13:47:05 | INFO | api_server | event=PROCESSING_COMPLETED | job_id=4e994ac445c0 | msg=report=text_report.json
+2026-12-04 13:47:05 | INFO | api_server | event=PROCESSING_COMPLETED | job_id=4130bc38d9ef | msg=report=csv_summary.json
+2026-12-04 13:47:05 | INFO | api_server | event=REPORT_DOWNLOADED | job_id=4130bc38d9ef | msg=to=127.0.0.1:49939 filename=csv_summary.json size=340
+2026-12-04 13:47:05 | INFO | api_server | event=REPORT_DOWNLOADED | job_id=4e994ac445c0 | msg=to=127.0.0.1:49941 filename=text_report.json size=65
+2026-12-04 13:47:53 | INFO | api_server | event=JOB_CREATED | job_id=ceb98c026c7b | msg=operation=text_report filename=notes.txt
+2026-12-04 13:49:49 | WARNING | api_server | event=UPLOAD_INTERRUPTED | job_id=ceb98c026c7b | msg=Yükleme başarısız; kısmi dosya temizlendi. | error=İstemci bağlantıyı kesti (10/52 bayt alındı).
+2026-12-04 13:52:34 | INFO | api_server | event=UPLOAD_ACCEPTED | job_id=ceb98c026c7b | msg=Dosya boyutu ve SHA-256 doğrulandı.
+2026-12-04 13:53:11 | INFO | api_server | event=JOB_CREATED | job_id=f86f0dd9f59f | msg=operation=csv_summary filename=broken.csv
+2026-12-04 13:53:11 | INFO | api_server | event=UPLOAD_ACCEPTED | job_id=f86f0dd9f59f | msg=Dosya boyutu ve SHA-256 doğrulandı.
+2026-12-04 13:53:11 | INFO | api_server | event=PROCESSING_STARTED | job_id=f86f0dd9f59f | msg=operation=csv_summary
+2026-12-04 13:53:11 | ERROR | api_server | event=PROCESSING_FAILED | job_id=f86f0dd9f59f | msg=RPC işlemi başarısız. | error=INVALID_CSV: Veri satırı 1 içinde 3 alan var; beklenen 2.

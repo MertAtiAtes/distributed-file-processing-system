@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Monitor (Read-Only WebSocket)</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      margin: 0;
+      padding: 24px;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+    .badge { padding: 6px 12px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; }
+    .connected { background: #14532d; color: #86efac; }
+    .disconnected { background: #7f1d1d; color: #fca5a5; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 24px; }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+    }
+    .card h2 { margin: 0; font-size: 0.9rem; color: #94a3b8; text-transform: uppercase; }
+    .card .num { font-size: 2.5rem; font-weight: 700; margin-top: 8px; }
+    .active .num { color: #38bdf8; }
+    .completed .num { color: #4ade80; }
+    .failed .num { color: #f87171; }
+    .feed {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .feed h3 { margin-top: 0; font-size: 1rem; color: #cbd5e1; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid #334155; }
+    th { color: #94a3b8; font-weight: 600; }
+    code { background: #0f172a; padding: 2px 6px; border-radius: 4px; color: #facc15; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Modular File Processing — Live Monitor</h1>
+      <span id="conn-badge" class="badge disconnected">Bağlanıyor...</span>
+    </header>
+
+    <div class="cards">
+      <div class="card active">
+        <h2>Active Jobs</h2>
+        <div class="num" id="count-active">0</div>
+      </div>
+      <div class="card completed">
+        <h2>Completed Jobs</h2>
+        <div class="num" id="count-completed">0</div>
+      </div>
+      <div class="card failed">
+        <h2>Failed Jobs</h2>
+        <div class="num" id="count-failed">0</div>
+      </div>
+    </div>
+
+    <div class="feed">
+      <h3>Canlı İş Olayları (Salt Okunur)</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Zaman</th>
+            <th>Olay</th>
+            <th>Job ID</th>
+            <th>Durum</th>
+            <th>Detay</th>
+          </tr>
+        </thead>
+        <tbody id="event-body"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    const wsHost = window.location.hostname || "127.0.0.1";
+    const wsUrl = `ws://${wsHost}:5003`;
+    const badge = document.getElementById("conn-badge");
+    const tbody = document.getElementById("event-body");
+
+    function updateCounts(counts) {
+      document.getElementById("count-active").textContent = counts.active ?? 0;
+      document.getElementById("count-completed").textContent = counts.completed ?? 0;
+      document.getElementById("count-failed").textContent = counts.failed ?? 0;
+    }
+
+    function prependEvent(ev) {
+      const tr = document.createElement("tr");
+      tr.innerHTML = `
+        <td>${ev.timestamp || ""}</td>
+        <td><strong>${ev.event || ""}</strong></td>
+        <td><code>${ev.job_id || "-"}</code></td>
+        <td>${ev.status || "-"}</td>
+        <td>${ev.detail || ""}</td>
+      `;
+      tbody.prepend(tr);
+    }
+
+    function connect() {
+      const ws = new WebSocket(wsUrl);
+      ws.onopen = () => {
+        badge.textContent = "Canlı Bağlı (Port 5003)";
+        badge.className = "badge connected";
+      };
+      ws.onmessage = (msg) => {
+        const data = JSON.parse(msg.data);
+        if (data.counts) updateCounts(data.counts);
+        if (data.type === "snapshot" && Array.isArray(data.events)) {
+          tbody.innerHTML = "";
+          data.events.forEach(prependEvent);
+        } else if (data.type === "event" && data.event) {
+          prependEvent(data.event);
+        }
+      };
+      ws.onclose = () => {
+        badge.textContent = "Bağlantı Kesildi (Yeniden deneniyor...)";
+        badge.className = "badge disconnected";
+        setTimeout(connect, 2000);
+      };
+    }
+
+    connect();
+  </script>
+</body>
+</html>
